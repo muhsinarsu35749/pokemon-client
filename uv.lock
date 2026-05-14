@@ -1,0 +1,19 @@
+version = 1
+revision = 3
+requires-python = ">=3.12"
+
+[manifest]
+members = [
+    "pokemon-app",
+    "pokemon-client",
+]
+
+[[package]]
+name = "pokemon-app"
+version = "0.1.0"
+source = { virtual = "pokemon-app" }
+
+[[package]]
+name = "pokemon-client"
+version = "0.1.0"
+source = { virtual = "." }

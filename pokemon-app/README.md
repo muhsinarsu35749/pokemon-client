@@ -1,0 +1,1 @@
+# set up command is "pip install uv" and make sure to use cose "uv run main.py" to run it.
